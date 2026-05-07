@@ -1,0 +1,16 @@
+
+.root{
+   -fx:background-color:transparent;
+   -fx:border:none;
+   -fx-text-fill:red;
+}
+
+.button{
+   -fx:background-color:#FFFFFF;
+   -fx:border:none;
+   -fx-text-fill:#c3c3c3;
+}
+
+.container{
+   -fx-background-radius: 10;
+}

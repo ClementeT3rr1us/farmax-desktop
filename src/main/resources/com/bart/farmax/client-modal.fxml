@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="345.0" prefWidth="623.0" style="-fx-background-color: #fff;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bart.farmax.ClientModalController">
+    <children>
+        <AnchorPane prefHeight="41.0" prefWidth="623.0" style="-fx-background-color: #47b867;">
+            <children>
+                <Label layoutX="14.0" layoutY="12.0" text="Insira os dados do cliente" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <Button layoutX="22.0" layoutY="282.0" mnemonicParsing="false" onAction="#insertClient" prefHeight="30.0" prefWidth="131.0" styleClass="btnInsert" stylesheets="@../../../css/product.css" text="Guardar" />
+        <Button layoutX="167.0" layoutY="282.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="131.0" styleClass="btnUpdate" stylesheets="@../../../css/product.css" text="Actualizar" />
+        <Button layoutX="312.0" layoutY="282.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="131.0" styleClass="btnDelete" stylesheets="@../../../css/product.css" text="Apagar" />
+        <Button layoutX="454.0" layoutY="282.0" mnemonicParsing="false" onAction="#cleanClientField" prefHeight="30.0" prefWidth="131.0" styleClass="btnClean" stylesheets="@../../../css/product.css" text="Limpar" />
+      <TextField fx:id="txtName" layoutX="22.0" layoutY="66.0" prefHeight="25.0" prefWidth="276.0" promptText="Nome do cliente" />
+      <TextField fx:id="txtPhone" layoutX="325.0" layoutY="66.0" prefHeight="25.0" prefWidth="276.0" promptText="Telefone" />
+      <TextField fx:id="txtDoc" layoutX="22.0" layoutY="116.0" prefHeight="25.0" prefWidth="276.0" promptText="Nº do documento de identificação" />
+      <TextField fx:id="txtAdress" layoutX="325.0" layoutY="116.0" prefHeight="25.0" prefWidth="276.0" promptText="Endereço" />
+      <TextArea fx:id="txtNote" layoutX="22.0" layoutY="154.0" prefHeight="111.0" prefWidth="577.0" promptText="Notas ou observações" />
+    </children>
+</AnchorPane>

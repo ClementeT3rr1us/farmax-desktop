@@ -1,0 +1,23 @@
+.btnInsert{
+    -fx-background-color: rgb(6, 165, 6);
+    -fx-text-fill:#fff;
+}
+
+.btnUpdate{
+    -fx-background-color: #216fdb;
+    -fx-text-fill:#fff;
+}
+
+.btnDelete{
+    -fx-background-color: red;
+    -fx-text-fill:#fff;
+}
+
+.btnClean{
+    -fx-background-color: #c3c3c3;
+    -fx-text-fill:#fff;
+}
+
+.tb_header{
+    -fx-background-color: #fff;
+}

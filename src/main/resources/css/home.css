@@ -1,0 +1,84 @@
+.menu-logo{
+    -fx-padding:10;
+}
+
+.menuItem{
+     -fx-background-color:#ffffff;
+     -fx-background-radius:0;
+     -fx-effect:none;
+     -fx-outline:none;
+     -fx-text-align:left;
+     -fx-text-fill:#000000;
+     -fx-justify-content: left;
+     -fx-icon-color:#b1b1b1;
+}
+
+
+.menuItem:hover{
+     -fx-background-color:#47b867;
+     -fx-background-radius:8;
+     -fx-border:none;
+     -fx-fill:#fff;
+
+}
+
+.menuItem:hover{
+     -fx-fill:#fff;
+
+}
+
+.card1{
+      -fx-background-color: linear-gradient(palevioletred, #ffffff);
+      -fx-width: 300;
+      -fx-height: 150;
+      -fx-color: white;
+      -fx-background-radius: 10;
+      -fx-background-image: url('../imgs/circle.png');
+      -fx-background-repeat: no-repeat;
+      -fx-background-size: auto;
+      -fx-background-position: right;
+      -fx-padding: 10;
+      -fx-display: flex;
+      -fx-flex-direction: row;
+      -fx-justify-content: space-between;
+      -fx-align-items: center;
+      /* border: 1px solid black; */
+}
+
+.card2{
+      -fx-background-color: linear-gradient(#1878be, #ffffff);
+      -fx-width: 300;
+      -fx-height: 150;
+      -fx-color: white;
+      -fx-background-radius: 10;
+      -fx-background-image: url('../imgs/circle.png');
+      -fx-background-repeat: no-repeat;
+      -fx-background-size: auto;
+      -fx-background-position: right;
+      -fx-padding: 10;
+      -fx-display: flex;
+      -fx-flex-direction: row;
+      -fx-justify-content: space-between;
+      -fx-align-items: center;
+      /* border: 1px solid black; */
+}
+
+.card3{
+      -fx-background-color: linear-gradient(#47b867, #ffffff);
+      -fx-width: 300;
+      -fx-height: 150;
+      -fx-color: white;
+      -fx-background-radius: 10;
+      -fx-background-image: url('../imgs/circle.png');
+      -fx-background-repeat: no-repeat;
+      -fx-background-size: auto;
+      -fx-background-position: right;
+      -fx-padding: 10;
+      -fx-display: flex;
+      -fx-flex-direction: row;
+      -fx-justify-content: space-between;
+      -fx-align-items: center;
+      /* border: 1px solid black; */
+}
+
+

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="559.0" prefWidth="665.0" style="-fx-background-color: #fff;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bart.farmax.POSModalController">
+   <children>
+      <AnchorPane prefHeight="41.0" prefWidth="665.0" style="-fx-background-color: #47b867;">
+         <children>
+            <Label layoutX="14.0" layoutY="12.0" text="Informações da venda" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Label layoutX="22.0" layoutY="63.0" text="Informação do cliente">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="41.0" fitWidth="43.0" layoutX="22.0" layoutY="89.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imgs/foto-do-usuario.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="63.0" layoutY="89.0" text="Nome do cliente" textFill="#b1b1b1" />
+      <Label layoutX="63.0" layoutY="110.0" text="Label" />
+      <Pane layoutX="22.0" layoutY="136.0" prefHeight="400.0" prefWidth="296.0" style="-fx-background-color: #F8F8FF;" />
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="449.0" layoutY="55.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imgs/payment_method.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="417.0" layoutY="226.0" text="FORMA DE PAGAMENTO" textFill="#47b867">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <Button layoutX="438.0" layoutY="280.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="159.0" style="-fx-background-color: #47b867;" text="DINHEIRO" textFill="WHITE" />
+      <Button layoutX="438.0" layoutY="336.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="159.0" style="-fx-background-color: #47b867;" text="CARTÃO" textFill="WHITE" />
+      <Button layoutX="438.0" layoutY="387.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="159.0" style="-fx-background-color: #47b867;" text="TRANSFERÊNCIA" textFill="WHITE" />
+      <Button layoutX="333.0" layoutY="484.0" mnemonicParsing="false" onAction="#loadDiscount" prefHeight="41.0" prefWidth="159.0" style="-fx-background-color: #216fdb;" text="DESCONTO" textFill="WHITE" />
+      <Button layoutX="497.0" layoutY="484.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="159.0" style="-fx-background-color: #47b867;" text="FINALIZAR" textFill="WHITE" />
+      <Label layoutX="272.0" layoutY="78.0" prefHeight="39.0" prefWidth="189.0" text="38.000 Kzs">
+         <font>
+            <Font name="System Bold Italic" size="27.0" />
+         </font>
+      </Label>
+      <Label layoutX="298.0" layoutY="55.0" text="Total a pagar" textFill="#ff7a7a">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Button layoutX="184.0" layoutY="51.0" mnemonicParsing="false" onAction="#loadClientInformation" style="-fx-background-color: #216fdb;" text="+" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

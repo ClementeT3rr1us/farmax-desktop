@@ -1,0 +1,41 @@
+.txtAddToCart{
+    -fx-background-image: url('../imgs/ic_barcodescannig.png');
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: auto;
+    -fx-background-position: center;
+    -fx-border-color:transparent;
+    -fx-border-width: 0 0 0 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: red;
+}
+
+.txtAddToCart:focused{
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.cartItem{
+    -fx-border-color: transparent transparent #b1b1b1 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-style: solid;
+}
+
+.card{
+  -fx-background-color:white;
+  -fx-background-radius:15;
+  -fx-effect:dropshadow(gaussian, rgba(0,0,0,0.2), 8,0.3,0,3);
+  -fx-margin:10 10 10 10;
+}
+
+.card:hover{
+   -fx-background-radius:15;
+   -fx-background-color:#f8f8f8;
+}
+
+.tile-pane{
+   -fx-border-color: transparent;
+   -fx-padding:10;
+   -fx-border-color: transparent transparent #b1b1b1 transparent;
+}
+

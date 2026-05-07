@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="503.0" prefWidth="840.0" style="-fx-background-color: #f5f6f6;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bart.farmax.ClientController">
+    <children>
+        <AnchorPane prefHeight="39.0" prefWidth="840.0" style="-fx-background-color: #47b867;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <Label layoutX="14.0" layoutY="4.0" text="Lista de clientes" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <TableView fx:id="clientTable" layoutX="12.0" layoutY="160.0" prefHeight="300.0" prefWidth="816.0" style="-fx-background-color: #ffffff;" AnchorPane.bottomAnchor="43.0" AnchorPane.leftAnchor="12.0" AnchorPane.rightAnchor="12.0" AnchorPane.topAnchor="160.0" />
+        <TextField fx:id="txtName" layoutX="14.0" layoutY="123.0" />
+        <TextField fx:id="txtPhoneNumber" layoutX="172.0" layoutY="123.0" />
+        <Button fx:id="btnAddNew" layoutX="753.0" layoutY="56.0" mnemonicParsing="false" onAction="#openModal" style="-fx-background-color: #47b867;" text="Add. Novo" textFill="WHITE" AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="56.0" />
+        <Label layoutX="14.0" layoutY="100.0" text="Nome do cliente" />
+        <TextField fx:id="txtDocumentNumber" layoutX="333.0" layoutY="123.0" />
+        <Label layoutX="333.0" layoutY="100.0" text="Documento de identificação" />
+        <AnchorPane layoutX="631.0" layoutY="470.0" prefHeight="27.0" prefWidth="196.0" style="-fx-background-color: #fff; -fx-border-color: #919191;" AnchorPane.bottomAnchor="6.0" AnchorPane.rightAnchor="7.0">
+            <children>
+                <Button fx:id="btnPrevious" mnemonicParsing="false" style="-fx-background-color: #47b867;" text="&lt;&lt;" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnNext" layoutX="167.0" mnemonicParsing="false" style="-fx-background-color: #47b867;" text="&gt;&gt;" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Label fx:id="lblPageNumber" alignment="CENTER" contentDisplay="CENTER" layoutX="33.0" layoutY="4.0" prefHeight="17.0" prefWidth="135.0" text="1" textAlignment="CENTER" textFill="#313131" AnchorPane.leftAnchor="33.0" AnchorPane.rightAnchor="33.0">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <Button fx:id="btnGoBack" layoutX="16.0" layoutY="56.0" mnemonicParsing="false" onAction="#goBack" style="-fx-background-color: #47b867;" text="Voltar para home" textFill="WHITE" />
+      <Label layoutX="172.0" layoutY="100.0" text="Nº de telefone" />
+    </children>
+</AnchorPane>

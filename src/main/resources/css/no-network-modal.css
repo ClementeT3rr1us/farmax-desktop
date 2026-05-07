@@ -1,0 +1,18 @@
+.root{
+  -fx-background-color: transparent;
+}
+
+.modal-body{
+  -fx-background-color: #fff;
+  -fx-background-radius: 12;
+}
+
+.button{
+  -fx-background-color: #fff;
+  -fx-border:none;
+  -fx-text-fill: #c3c3c3;
+}
+
+.button:hover{
+  -fx-text-fill: #216fdb;
+}

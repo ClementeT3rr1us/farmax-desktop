@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="515.0" prefWidth="665.0" spacing="20.0" style="-fx-background-color: transparent;" styleClass="root" stylesheets="@../../../css/login.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bart.farmax.HelloController">
+  <padding>
+    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+  </padding>
+  <children>
+    <AnchorPane prefHeight="502.0" prefWidth="625.0" styleClass="root" stylesheets="@../../../css/login.css">
+      <children>
+        <AnchorPane layoutX="6.0" layoutY="2.0" prefHeight="475.0" prefWidth="300.0" style="-fx-background-color: #47b867;">
+          <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="75.0" layoutY="163.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                <Image url="@../../../imgs/app_cover_green.png" />
+              </image>
+            </ImageView>
+          </children>
+        </AnchorPane>
+        <AnchorPane layoutX="319.0" layoutY="1.0" prefHeight="475.0" prefWidth="300.0" style="-fx-background-color: #fff;" styleClass="btn" stylesheets="@../../../css/login.css">
+          <children>
+            <ImageView fitHeight="85.0" fitWidth="82.0" layoutX="14.0" layoutY="42.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                <Image url="@../../../imgs/app_icon.png" />
+              </image>
+            </ImageView>
+            <Label layoutX="14.0" layoutY="124.0" text="Seja bem vindo (a)" textFill="#313131">
+              <font>
+                <Font name="System Bold" size="18.0" />
+              </font>
+            </Label>
+            <Label layoutX="14.0" layoutY="151.0" text="Insira seus dados de autenticação" textFill="#303030de" />
+            <TextField fx:id="txtUser" focusTraversable="false" layoutX="18.0" layoutY="225.0" prefHeight="25.0" prefWidth="264.0" promptText="Insira seu usuário" styleClass="custom-text-field" />
+            <PasswordField fx:id="txtPassword" focusTraversable="false" layoutX="18.0" layoutY="286.0" prefHeight="25.0" prefWidth="264.0" promptText="Insira sua password" styleClass="custom-text-field" />
+            <Label layoutX="172.0" layoutY="326.0" prefHeight="17.0" prefWidth="110.0" text="Esqueceu a senha?" textFill="#47b867">
+              <font>
+                <Font name="System Bold" size="12.0" />
+              </font>
+            </Label>
+            <Button fx:id="btnLogin" focusTraversable="false" layoutX="18.0" layoutY="371.0" mnemonicParsing="false" onAction="#signIn" prefHeight="33.0" prefWidth="264.0" style="-fx-background-color: #47b867;" styleClass="btn" stylesheets="@../../../css/login.css" text="Entrar" textFill="WHITE">
+              <cursor>
+                <Cursor fx:constant="HAND" />
+              </cursor>
+            </Button>
+            <Label fx:id="txtSignup" layoutX="121.0" layoutY="418.0" onMouseClicked="#signUp" text="Criar conta" textFill="#1878be">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Label>
+                  <Label layoutX="18.0" layoutY="205.0" text="Usuário" textFill="#313131">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="18.0" layoutY="266.0" text="Senha" textFill="#313131">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+          </children>
+        </AnchorPane>
+      </children>
+    </AnchorPane>
+  </children>
+</VBox>

@@ -1,0 +1,20 @@
+.root{
+  -fx-background-color:transparent;
+}
+
+.btn{
+  -fx-background-color:#47b867;
+  -fx-border:none;
+  -fx-outline:none;
+}
+
+.custom-text-field{
+  -fx-background-color:transparent;
+  -fx-padding: 0 0 5 0;
+  -fx-border-width: 0 0 2 0;
+  -fx-border-color: #47b867;
+}
+
+.custom-text-field:focused{
+  -fx-border-color: #03A9F4;
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane fx:id="card" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="185.0" prefWidth="179.0" styleClass="card" stylesheets="@../../../css/pos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bart.farmax.POSCardProductController">
+   <children>
+      <ImageView fx:id="imagem" fitHeight="115.0" fitWidth="191.0" layoutX="32.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../imgs/product-def-photo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="name" layoutX="7.0" layoutY="115.0" prefHeight="34.0" prefWidth="166.0" text="Nome do produto teste">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="price" layoutX="7.0" layoutY="149.0" prefHeight="24.0" prefWidth="166.0" text="500 kzs" />
+   </children>
+</Pane>

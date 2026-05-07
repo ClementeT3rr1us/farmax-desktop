@@ -1,0 +1,32 @@
+.main{
+  -fx-background-image: url('../imgs/farmax-signup-bg.jpg');
+  -fx-background-repeat: no-repeat;
+  -fx-background-size: cover;
+  -fx-background-position: center;
+  -fx-background-radius: 3;
+}
+
+.container{
+  -fx-background-color: rgba(255, 255, 255, 0.635);
+  -fx-background-radius: 5;
+}
+
+.custom-text-field{
+  -fx-background-color:transparent;
+  -fx-padding: 0 0 5 0;
+  -fx-border-width: 0 0 2 0;
+  -fx-border-color: #47b867;
+}
+
+.custom-text-field:focused{
+  -fx-border-color: #03A9F4;
+}
+
+.button{
+  -fx-background-color: #47b867;
+  -fx-text-fill: #fff;
+  padding:8;
+}
+
+
+
